@@ -1,0 +1,1172 @@
+[
+    {
+        "country": "Afghanistan",
+        "code": "AF",
+        "phoneCode": "+93",
+        "status": "1"
+    },
+    {
+        "country": "Albania",
+        "code": "AL",
+        "phoneCode": "+355",
+        "status": "1"
+    },
+    {
+        "country": "Algeria",
+        "code": "DZ",
+        "phoneCode": "+213",
+        "status": "1"
+    },
+    {
+        "country": "Andorra",
+        "code": "AD",
+        "phoneCode": "+376",
+        "status": "1"
+    },
+    {
+        "country": "Angola",
+        "code": "AO",
+        "phoneCode": "+244",
+        "status": "1"
+    },
+    {
+        "country": "Antigua and Barbuda",
+        "code": "AG",
+        "phoneCode": "+1-268",
+        "status": "1"
+    },
+    {
+        "country": "Argentina",
+        "code": "AR",
+        "phoneCode": "+54",
+        "status": "1"
+    },
+    {
+        "country": "Armenia",
+        "code": "AM",
+        "phoneCode": "+374",
+        "status": "1"
+    },
+    {
+        "country": "Australia",
+        "code": "AU",
+        "phoneCode": "+61",
+        "status": "1"
+    },
+    {
+        "country": "Austria",
+        "code": "AT",
+        "phoneCode": "+43",
+        "status": "1"
+    },
+    {
+        "country": "Azerbaijan",
+        "code": "AZ",
+        "phoneCode": "+994",
+        "status": "1"
+    },
+    {
+        "country": "Bahamas",
+        "code": "BS",
+        "phoneCode": "+1-242",
+        "status": "1"
+    },
+    {
+        "country": "Bahrain",
+        "code": "BH",
+        "phoneCode": "+973",
+        "status": "1"
+    },
+    {
+        "country": "Bangladesh",
+        "code": "BD",
+        "phoneCode": "+880",
+        "status": "1"
+    },
+    {
+        "country": "Barbados",
+        "code": "BB",
+        "phoneCode": "+1-246",
+        "status": "1"
+    },
+    {
+        "country": "Belarus",
+        "code": "BY",
+        "phoneCode": "+375",
+        "status": "1"
+    },
+    {
+        "country": "Belgium",
+        "code": "BE",
+        "phoneCode": "+32",
+        "status": "1"
+    },
+    {
+        "country": "Belize",
+        "code": "BZ",
+        "phoneCode": "+501",
+        "status": "1"
+    },
+    {
+        "country": "Benin",
+        "code": "BJ",
+        "phoneCode": "+229",
+        "status": "1"
+    },
+    {
+        "country": "Bhutan",
+        "code": "BT",
+        "phoneCode": "+975",
+        "status": "1"
+    },
+    {
+        "country": "Bolivia",
+        "code": "BO",
+        "phoneCode": "+591",
+        "status": "1"
+    },
+    {
+        "country": "Bosnia and Herzegovina",
+        "code": "BA",
+        "phoneCode": "+387",
+        "status": "1"
+    },
+    {
+        "country": "Botswana",
+        "code": "BW",
+        "phoneCode": "+267",
+        "status": "1"
+    },
+    {
+        "country": "Brazil",
+        "code": "BR",
+        "phoneCode": "+55",
+        "status": "1"
+    },
+    {
+        "country": "Brunei",
+        "code": "BN",
+        "phoneCode": "+673",
+        "status": "1"
+    },
+    {
+        "country": "Bulgaria",
+        "code": "BG",
+        "phoneCode": "+359",
+        "status": "1"
+    },
+    {
+        "country": "Burkina Faso",
+        "code": "BF",
+        "phoneCode": "+226",
+        "status": "1"
+    },
+    {
+        "country": "Burundi",
+        "code": "BI",
+        "phoneCode": "+257",
+        "status": "1"
+    },
+    {
+        "country": "Cambodia",
+        "code": "KH",
+        "phoneCode": "+855",
+        "status": "1"
+    },
+    {
+        "country": "Cameroon",
+        "code": "CM",
+        "phoneCode": "+237",
+        "status": "1"
+    },
+    {
+        "country": "Canada",
+        "code": "CA",
+        "phoneCode": "+1",
+        "status": "1"
+    },
+    {
+        "country": "Cape Verde",
+        "code": "CV",
+        "phoneCode": "+238",
+        "status": "1"
+    },
+    {
+        "country": "Central African Republic",
+        "code": "CF",
+        "phoneCode": "+236",
+        "status": "1"
+    },
+    {
+        "country": "Chad",
+        "code": "TD",
+        "phoneCode": "+235",
+        "status": "1"
+    },
+    {
+        "country": "Chile",
+        "code": "CL",
+        "phoneCode": "+56",
+        "status": "1"
+    },
+    {
+        "country": "China",
+        "code": "CN",
+        "phoneCode": "+86",
+        "status": "1"
+    },
+    {
+        "country": "Colombia",
+        "code": "CO",
+        "phoneCode": "+57",
+        "status": "1"
+    },
+    {
+        "country": "Comoros",
+        "code": "KM",
+        "phoneCode": "+269",
+        "status": "1"
+    },
+    {
+        "country": "Congo (Brazzaville)",
+        "code": "CG",
+        "phoneCode": "+242",
+        "status": "1"
+    },
+    {
+        "country": "Congo (Kinshasa)",
+        "code": "CD",
+        "phoneCode": "+243",
+        "status": "1"
+    },
+    {
+        "country": "Costa Rica",
+        "code": "CR",
+        "phoneCode": "+506",
+        "status": "1"
+    },
+    {
+        "country": "Croatia",
+        "code": "HR",
+        "phoneCode": "+385",
+        "status": "1"
+    },
+    {
+        "country": "Cuba",
+        "code": "CU",
+        "phoneCode": "+53",
+        "status": "1"
+    },
+    {
+        "country": "Cyprus",
+        "code": "CY",
+        "phoneCode": "+357",
+        "status": "1"
+    },
+    {
+        "country": "Czech Republic",
+        "code": "CZ",
+        "phoneCode": "+420",
+        "status": "1"
+    },
+    {
+        "country": "Denmark",
+        "code": "DK",
+        "phoneCode": "+45",
+        "status": "1"
+    },
+    {
+        "country": "Djibouti",
+        "code": "DJ",
+        "phoneCode": "+253",
+        "status": "1"
+    },
+    {
+        "country": "Dominica",
+        "code": "DM",
+        "phoneCode": "+1-767",
+        "status": "1"
+    },
+    {
+        "country": "Dominican Republic",
+        "code": "DO",
+        "phoneCode": "+1-809",
+        "status": "1"
+    },
+    {
+        "country": "East Timor",
+        "code": "TL",
+        "phoneCode": "+670",
+        "status": "1"
+    },
+    {
+        "country": "Ecuador",
+        "code": "EC",
+        "phoneCode": "+593",
+        "status": "1"
+    },
+    {
+        "country": "Egypt",
+        "code": "EG",
+        "phoneCode": "+20",
+        "status": "1"
+    },
+    {
+        "country": "El Salvador",
+        "code": "SV",
+        "phoneCode": "+503",
+        "status": "1"
+    },
+    {
+        "country": "Equatorial Guinea",
+        "code": "GQ",
+        "phoneCode": "+240",
+        "status": "1"
+    },
+    {
+        "country": "Eritrea",
+        "code": "ER",
+        "phoneCode": "+291",
+        "status": "1"
+    },
+    {
+        "country": "Estonia",
+        "code": "EE",
+        "phoneCode": "+372",
+        "status": "1"
+    },
+    {
+        "country": "Eswatini",
+        "code": "SZ",
+        "phoneCode": "+268",
+        "status": "1"
+    },
+    {
+        "country": "Ethiopia",
+        "code": "ET",
+        "phoneCode": "+251",
+        "status": "1"
+    },
+    {
+        "country": "Fiji",
+        "code": "FJ",
+        "phoneCode": "+679",
+        "status": "1"
+    },
+    {
+        "country": "Finland",
+        "code": "FI",
+        "phoneCode": "+358",
+        "status": "1"
+    },
+    {
+        "country": "France",
+        "code": "FR",
+        "phoneCode": "+33",
+        "status": "1"
+    },
+    {
+        "country": "Gabon",
+        "code": "GA",
+        "phoneCode": "+241",
+        "status": "1"
+    },
+    {
+        "country": "Gambia",
+        "code": "GM",
+        "phoneCode": "+220",
+        "status": "1"
+    },
+    {
+        "country": "Georgia",
+        "code": "GE",
+        "phoneCode": "+995",
+        "status": "1"
+    },
+    {
+        "country": "Germany",
+        "code": "DE",
+        "phoneCode": "+49",
+        "status": "1"
+    },
+    {
+        "country": "Ghana",
+        "code": "GH",
+        "phoneCode": "+233",
+        "status": "1"
+    },
+    {
+        "country": "Greece",
+        "code": "GR",
+        "phoneCode": "+30",
+        "status": "1"
+    },
+    {
+        "country": "Grenada",
+        "code": "GD",
+        "phoneCode": "+1-473",
+        "status": "1"
+    },
+    {
+        "country": "Guatemala",
+        "code": "GT",
+        "phoneCode": "+502",
+        "status": "1"
+    },
+    {
+        "country": "Guinea",
+        "code": "GN",
+        "phoneCode": "+224",
+        "status": "1"
+    },
+    {
+        "country": "Guinea-Bissau",
+        "code": "GW",
+        "phoneCode": "+245",
+        "status": "1"
+    },
+    {
+        "country": "Guyana",
+        "code": "GY",
+        "phoneCode": "+592",
+        "status": "1"
+    },
+    {
+        "country": "Haiti",
+        "code": "HT",
+        "phoneCode": "+509",
+        "status": "1"
+    },
+    {
+        "country": "Honduras",
+        "code": "HN",
+        "phoneCode": "+504",
+        "status": "1"
+    },
+    {
+        "country": "Hungary",
+        "code": "HU",
+        "phoneCode": "+36",
+        "status": "1"
+    },
+    {
+        "country": "Iceland",
+        "code": "IS",
+        "phoneCode": "+354",
+        "status": "1"
+    },
+    {
+        "country": "India",
+        "code": "IN",
+        "phoneCode": "+91",
+        "status": "1"
+    },
+    {
+        "country": "Indonesia",
+        "code": "ID",
+        "phoneCode": "+62",
+        "status": "1"
+    },
+    {
+        "country": "Iran",
+        "code": "IR",
+        "phoneCode": "+98",
+        "status": "1"
+    },
+    {
+        "country": "Iraq",
+        "code": "IQ",
+        "phoneCode": "+964",
+        "status": "1"
+    },
+    {
+        "country": "Ireland",
+        "code": "IE",
+        "phoneCode": "+353",
+        "status": "1"
+    },
+    {
+        "country": "Israel",
+        "code": "IL",
+        "phoneCode": "+972",
+        "status": "1"
+    },
+    {
+        "country": "Italy",
+        "code": "IT",
+        "phoneCode": "+39",
+        "status": "1"
+    },
+    {
+        "country": "Jamaica",
+        "code": "JM",
+        "phoneCode": "+1-876",
+        "status": "1"
+    },
+    {
+        "country": "Japan",
+        "code": "JP",
+        "phoneCode": "+81",
+        "status": "1"
+    },
+    {
+        "country": "Jordan",
+        "code": "JO",
+        "phoneCode": "+962",
+        "status": "1"
+    },
+    {
+        "country": "Kazakhstan",
+        "code": "KZ",
+        "phoneCode": "+7",
+        "status": "1"
+    },
+    {
+        "country": "Kenya",
+        "code": "KE",
+        "phoneCode": "+254",
+        "status": "1"
+    },
+    {
+        "country": "Kiribati",
+        "code": "KI",
+        "phoneCode": "+686",
+        "status": "1"
+    },
+    {
+        "country": "North Korea",
+        "code": "KP",
+        "phoneCode": "+850",
+        "status": "1"
+    },
+    {
+        "country": "South Korea",
+        "code": "KR",
+        "phoneCode": "+82",
+        "status": "1"
+    },
+    {
+        "country": "Kuwait",
+        "code": "KW",
+        "phoneCode": "+965",
+        "status": "1"
+    },
+    {
+        "country": "Kyrgyzstan",
+        "code": "KG",
+        "phoneCode": "+996",
+        "status": "1"
+    },
+    {
+        "country": "Laos",
+        "code": "LA",
+        "phoneCode": "+856",
+        "status": "1"
+    },
+    {
+        "country": "Latvia",
+        "code": "LV",
+        "phoneCode": "+371",
+        "status": "1"
+    },
+    {
+        "country": "Lebanon",
+        "code": "LB",
+        "phoneCode": "+961",
+        "status": "1"
+    },
+    {
+        "country": "Lesotho",
+        "code": "LS",
+        "phoneCode": "+266",
+        "status": "1"
+    },
+    {
+        "country": "Liberia",
+        "code": "LR",
+        "phoneCode": "+231",
+        "status": "1"
+    },
+    {
+        "country": "Libya",
+        "code": "LY",
+        "phoneCode": "+218",
+        "status": "1"
+    },
+    {
+        "country": "Liechtenstein",
+        "code": "LI",
+        "phoneCode": "+423",
+        "status": "1"
+    },
+    {
+        "country": "Lithuania",
+        "code": "LT",
+        "phoneCode": "+370",
+        "status": "1"
+    },
+    {
+        "country": "Luxembourg",
+        "code": "LU",
+        "phoneCode": "+352",
+        "status": "1"
+    },
+    {
+        "country": "Madagascar",
+        "code": "MG",
+        "phoneCode": "+261",
+        "status": "1"
+    },
+    {
+        "country": "Malawi",
+        "code": "MW",
+        "phoneCode": "+265",
+        "status": "1"
+    },
+    {
+        "country": "Malaysia",
+        "code": "MY",
+        "phoneCode": "+60",
+        "status": "1"
+    },
+    {
+        "country": "Maldives",
+        "code": "MV",
+        "phoneCode": "+960",
+        "status": "1"
+    },
+    {
+        "country": "Mali",
+        "code": "ML",
+        "phoneCode": "+223",
+        "status": "1"
+    },
+    {
+        "country": "Malta",
+        "code": "MT",
+        "phoneCode": "+356",
+        "status": "1"
+    },
+    {
+        "country": "Marshall Islands",
+        "code": "MH",
+        "phoneCode": "+692",
+        "status": "1"
+    },
+    {
+        "country": "Mauritania",
+        "code": "MR",
+        "phoneCode": "+222",
+        "status": "1"
+    },
+    {
+        "country": "Mauritius",
+        "code": "MU",
+        "phoneCode": "+230",
+        "status": "1"
+    },
+    {
+        "country": "Mexico",
+        "code": "MX",
+        "phoneCode": "+52",
+        "status": "1"
+    },
+    {
+        "country": "Micronesia",
+        "code": "FM",
+        "phoneCode": "+691",
+        "status": "1"
+    },
+    {
+        "country": "Moldova",
+        "code": "MD",
+        "phoneCode": "+373",
+        "status": "1"
+    },
+    {
+        "country": "Monaco",
+        "code": "MC",
+        "phoneCode": "+377",
+        "status": "1"
+    },
+    {
+        "country": "Mongolia",
+        "code": "MN",
+        "phoneCode": "+976",
+        "status": "1"
+    },
+    {
+        "country": "Montenegro",
+        "code": "ME",
+        "phoneCode": "+382",
+        "status": "1"
+    },
+    {
+        "country": "Morocco",
+        "code": "MA",
+        "phoneCode": "+212",
+        "status": "1"
+    },
+    {
+        "country": "Mozambique",
+        "code": "MZ",
+        "phoneCode": "+258",
+        "status": "1"
+    },
+    {
+        "country": "Myanmar",
+        "code": "MM",
+        "phoneCode": "+95",
+        "status": "1"
+    },
+    {
+        "country": "Namibia",
+        "code": "NA",
+        "phoneCode": "+264",
+        "status": "1"
+    },
+    {
+        "country": "Nauru",
+        "code": "NR",
+        "phoneCode": "+674",
+        "status": "1"
+    },
+    {
+        "country": "Nepal",
+        "code": "NP",
+        "phoneCode": "+977",
+        "status": "1"
+    },
+    {
+        "country": "Netherlands",
+        "code": "NL",
+        "phoneCode": "+31",
+        "status": "1"
+    },
+    {
+        "country": "New Zealand",
+        "code": "NZ",
+        "phoneCode": "+64",
+        "status": "1"
+    },
+    {
+        "country": "Nicaragua",
+        "code": "NI",
+        "phoneCode": "+505",
+        "status": "1"
+    },
+    {
+        "country": "Niger",
+        "code": "NE",
+        "phoneCode": "+227",
+        "status": "1"
+    },
+    {
+        "country": "Nigeria",
+        "code": "NG",
+        "phoneCode": "+234",
+        "status": "1"
+    },
+    {
+        "country": "North Macedonia",
+        "code": "MK",
+        "phoneCode": "+389",
+        "status": "1"
+    },
+    {
+        "country": "Norway",
+        "code": "NO",
+        "phoneCode": "+47",
+        "status": "1"
+    },
+    {
+        "country": "Oman",
+        "code": "OM",
+        "phoneCode": "+968",
+        "status": "1"
+    },
+    {
+        "country": "Pakistan",
+        "code": "PK",
+        "phoneCode": "+92",
+        "status": "1"
+    },
+    {
+        "country": "Palau",
+        "code": "PW",
+        "phoneCode": "+680",
+        "status": "1"
+    },
+    {
+        "country": "Palestine",
+        "code": "PS",
+        "phoneCode": "+970",
+        "status": "1"
+    },
+    {
+        "country": "Panama",
+        "code": "PA",
+        "phoneCode": "+507",
+        "status": "1"
+    },
+    {
+        "country": "Papua New Guinea",
+        "code": "PG",
+        "phoneCode": "+675",
+        "status": "1"
+    },
+    {
+        "country": "Paraguay",
+        "code": "PY",
+        "phoneCode": "+595",
+        "status": "1"
+    },
+    {
+        "country": "Peru",
+        "code": "PE",
+        "phoneCode": "+51",
+        "status": "1"
+    },
+    {
+        "country": "Philippines",
+        "code": "PH",
+        "phoneCode": "+63",
+        "status": "1"
+    },
+    {
+        "country": "Poland",
+        "code": "PL",
+        "phoneCode": "+48",
+        "status": "1"
+    },
+    {
+        "country": "Portugal",
+        "code": "PT",
+        "phoneCode": "+351",
+        "status": "1"
+    },
+    {
+        "country": "Qatar",
+        "code": "QA",
+        "phoneCode": "+974",
+        "status": "1"
+    },
+    {
+        "country": "Romania",
+        "code": "RO",
+        "phoneCode": "+40",
+        "status": "1"
+    },
+    {
+        "country": "Russia",
+        "code": "RU",
+        "phoneCode": "+7",
+        "status": "1"
+    },
+    {
+        "country": "Rwanda",
+        "code": "RW",
+        "phoneCode": "+250",
+        "status": "1"
+    },
+    {
+        "country": "Saint Kitts and Nevis",
+        "code": "KN",
+        "phoneCode": "+1-869",
+        "status": "1"
+    },
+    {
+        "country": "Saint Lucia",
+        "code": "LC",
+        "phoneCode": "+1-758",
+        "status": "1"
+    },
+    {
+        "country": "Saint Vincent and the Grenadines",
+        "code": "VC",
+        "phoneCode": "+1-784",
+        "status": "1"
+    },
+    {
+        "country": "Samoa",
+        "code": "WS",
+        "phoneCode": "+685",
+        "status": "1"
+    },
+    {
+        "country": "San Marino",
+        "code": "SM",
+        "phoneCode": "+378",
+        "status": "1"
+    },
+    {
+        "country": "Sao Tome and Principe",
+        "code": "ST",
+        "phoneCode": "+239",
+        "status": "1"
+    },
+    {
+        "country": "Saudi Arabia",
+        "code": "SA",
+        "phoneCode": "+966",
+        "status": "1"
+    },
+    {
+        "country": "Senegal",
+        "code": "SN",
+        "phoneCode": "+221",
+        "status": "1"
+    },
+    {
+        "country": "Serbia",
+        "code": "RS",
+        "phoneCode": "+381",
+        "status": "1"
+    },
+    {
+        "country": "Seychelles",
+        "code": "SC",
+        "phoneCode": "+248",
+        "status": "1"
+    },
+    {
+        "country": "Sierra Leone",
+        "code": "SL",
+        "phoneCode": "+232",
+        "status": "1"
+    },
+    {
+        "country": "Singapore",
+        "code": "SG",
+        "phoneCode": "+65",
+        "status": "1"
+    },
+    {
+        "country": "Slovakia",
+        "code": "SK",
+        "phoneCode": "+421",
+        "status": "1"
+    },
+    {
+        "country": "Slovenia",
+        "code": "SI",
+        "phoneCode": "+386",
+        "status": "1"
+    },
+    {
+        "country": "Solomon Islands",
+        "code": "SB",
+        "phoneCode": "+677",
+        "status": "1"
+    },
+    {
+        "country": "Somalia",
+        "code": "SO",
+        "phoneCode": "+252",
+        "status": "1"
+    },
+    {
+        "country": "South Africa",
+        "code": "ZA",
+        "phoneCode": "+27",
+        "status": "1"
+    },
+    {
+        "country": "South Sudan",
+        "code": "SS",
+        "phoneCode": "+211",
+        "status": "1"
+    },
+    {
+        "country": "Spain",
+        "code": "ES",
+        "phoneCode": "+34",
+        "status": "1"
+    },
+    {
+        "country": "Sri Lanka",
+        "code": "LK",
+        "phoneCode": "+94",
+        "status": "1"
+    },
+    {
+        "country": "Sudan",
+        "code": "SD",
+        "phoneCode": "+249",
+        "status": "1"
+    },
+    {
+        "country": "Suriname",
+        "code": "SR",
+        "phoneCode": "+597",
+        "status": "1"
+    },
+    {
+        "country": "Sweden",
+        "code": "SE",
+        "phoneCode": "+46",
+        "status": "1"
+    },
+    {
+        "country": "Switzerland",
+        "code": "CH",
+        "phoneCode": "+41",
+        "status": "1"
+    },
+    {
+        "country": "Syria",
+        "code": "SY",
+        "phoneCode": "+963",
+        "status": "1"
+    },
+    {
+        "country": "Taiwan",
+        "code": "TW",
+        "phoneCode": "+886",
+        "status": "1"
+    },
+    {
+        "country": "Tajikistan",
+        "code": "TJ",
+        "phoneCode": "+992",
+        "status": "1"
+    },
+    {
+        "country": "Tanzania",
+        "code": "TZ",
+        "phoneCode": "+255",
+        "status": "1"
+    },
+    {
+        "country": "Thailand",
+        "code": "TH",
+        "phoneCode": "+66",
+        "status": "1"
+    },
+    {
+        "country": "Togo",
+        "code": "TG",
+        "phoneCode": "+228",
+        "status": "1"
+    },
+    {
+        "country": "Tonga",
+        "code": "TO",
+        "phoneCode": "+676",
+        "status": "1"
+    },
+    {
+        "country": "Trinidad and Tobago",
+        "code": "TT",
+        "phoneCode": "+1-868",
+        "status": "1"
+    },
+    {
+        "country": "Tunisia",
+        "code": "TN",
+        "phoneCode": "+216",
+        "status": "1"
+    },
+    {
+        "country": "Turkey",
+        "code": "TR",
+        "phoneCode": "+90",
+        "status": "1"
+    },
+    {
+        "country": "Turkmenistan",
+        "code": "TM",
+        "phoneCode": "+993",
+        "status": "1"
+    },
+    {
+        "country": "Tuvalu",
+        "code": "TV",
+        "phoneCode": "+688",
+        "status": "1"
+    },
+    {
+        "country": "Uganda",
+        "code": "UG",
+        "phoneCode": "+256",
+        "status": "1"
+    },
+    {
+        "country": "Ukraine",
+        "code": "UA",
+        "phoneCode": "+380",
+        "status": "1"
+    },
+    {
+        "country": "United Arab Emirates",
+        "code": "AE",
+        "phoneCode": "+971",
+        "status": "1"
+    },
+    {
+        "country": "United Kingdom",
+        "code": "GB",
+        "phoneCode": "+44",
+        "status": "1"
+    },
+    {
+        "country": "United States",
+        "code": "US",
+        "phoneCode": "+1",
+        "status": "1"
+    },
+    {
+        "country": "Uruguay",
+        "code": "UY",
+        "phoneCode": "+598",
+        "status": "1"
+    },
+    {
+        "country": "Uzbekistan",
+        "code": "UZ",
+        "phoneCode": "+998",
+        "status": "1"
+    },
+    {
+        "country": "Vanuatu",
+        "code": "VU",
+        "phoneCode": "+678",
+        "status": "1"
+    },
+    {
+        "country": "Vatican City",
+        "code": "VA",
+        "phoneCode": "+39",
+        "status": "1"
+    },
+    {
+        "country": "Venezuela",
+        "code": "VE",
+        "phoneCode": "+58",
+        "status": "1"
+    },
+    {
+        "country": "Vietnam",
+        "code": "VN",
+        "phoneCode": "+84",
+        "status": "1"
+    },
+    {
+        "country": "Yemen",
+        "code": "YE",
+        "phoneCode": "+967",
+        "status": "1"
+    },
+    {
+        "country": "Zambia",
+        "code": "ZM",
+        "phoneCode": "+260",
+        "status": "1"
+    },
+    {
+        "country": "Zimbabwe",
+        "code": "ZW",
+        "phoneCode": "+263",
+        "status": "1"
+    }
+]

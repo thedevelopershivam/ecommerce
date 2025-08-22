@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="cid:logo" alt="Company Logo">
+            <h2>Thank you for your order!</h2>
+            <p>Order ID: {{orderId}}</p>
+        </div>
+
+        <table class="order-summary">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{#each products}}
+                <tr>
+                    <td style="padding: 10px; border: 1px solid #ccc;">
+                        <img src="{{this.imageUrl}}" alt="{{this.name}}" style="max-width: 100px; height: auto; max-height:150px;">
+                    </td>
+                    <td style="padding: 10px; border: 1px solid #ccc;">
+                        {{this.name}} <br>
+                        <small>Brand: {{this.brand}}</small><br>
+                        <small>Quantity: {{this.quantity}}</small>
+                    </td>
+                    <td style="padding: 10px; border: 1px solid #ccc; text-align: right;">
+                        ₹{{this.price}}
+                    </td>
+                </tr>
+                {{/each}}
+            </tbody>
+        </table>
+
+        <div class="total">
+            Total Amount: ₹{{totalAmount}}
+        </div>
+
+        <div class="address">
+            <h3>Shipping Address</h3>
+            <p>{{userAddress.name}}<br>
+                {{userAddress.address}}<br>
+                {{userAddress.city}}, {{userAddress.state}} - {{userAddress.zip}}<br>
+                Contact: {{userAddress.contact}}
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>
+                If you have any questions about your order, please contact us at support@pujakidukan.com.
+            </p>
+            <p>© 2024 Your Company Name. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,95 @@
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.mainSwiper {
+  position: relative;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.thumbSwiper {
+  margin-top: 1rem;
+}
+
+.thumbSwiper :global(.swiper-slide-thumb-active) img {
+  border: 2px solid #000;
+  opacity: 1;
+}
+
+.thumbSwiper img {
+  opacity: 0.7;
+  transition: opacity 0.3s ease, border-color 0.3s ease;
+}
+
+.thumbSwiper img:hover {
+  opacity: 1;
+  border-color: #000;
+}
+
+.fallback {
+  text-align: center;
+  color: #666;
+}
+
+.swiperButtonPrev,
+.swiperButtonNext {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.swiperButtonPrev::after,
+.swiperButtonNext::after {
+  content: "";
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  display: inline-block;
+  padding: 3px;
+}
+
+.swiperButtonPrev {
+  left: 10px;
+}
+
+.swiperButtonNext {
+  right: 10px;
+}
+
+.swiperButtonPrev::after {
+  transform: rotate(135deg);
+}
+
+.swiperButtonNext::after {
+  transform: rotate(-45deg);
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .thumbSwiper img {
+    border-color: #666;
+  }
+  .thumbSwiper :global(.swiper-slide-thumb-active) img,
+  .thumbSwiper img:hover {
+    border-color: #fff;
+  }
+  .swiperButtonPrev,
+  .swiperButtonNext {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .container {
+    padding: 0.5rem;
+  }
+}

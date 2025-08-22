@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+
+@theme {
+
+/* screens */
+  --breakpoint-xs: 480px;
+
+  
+  --color-bg: #ffffff;
+  --color-text: #3b2f2f;
+
+  /* Primary theme colors (spiritual-inspired) */
+  --color-primary: #f4a261;         /* Saffron */
+  --color-secondary: #7fb77e;       /* Soft Teal */
+  --color-accent: #ffd700;          /* Golden */
+  --color-deep: #6d597a;            /* Deep Violet */
+  --color-light: #faf3e0;           /* Cream */
+
+  /* Semantic colors */
+  --color-success: #15803d;
+  --color-warning: #ffb703;
+  --color-error: #d62828;
+  --color-info: blue;
+
+  /* Button colors */
+  --btn-primary-bg: var(--color-primary);
+  --btn-primary-text: #fff;
+  --btn-secondary-bg: var(--color-secondary);
+  --btn-secondary-text: #fff;
+
+  /* Border & Shadow */
+  --color-border: #e5e7eb;
+  --shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-medium: 0 4px 16px black;
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(135deg, #f4a261 0%, #ffd700 100%);
+  --gradient-footer: linear-gradient(to top, #faf3e0 0%, #ffffff 100%);
+}
+
+
+body{
+  @apply md:mb-0  mb-[70px] max-w-[1536px] mx-auto bg-gray-50;
+  color: #454545 !important;
+  
+}
+
+input:focus{
+  outline:none;
+}
+
+.ph{
+  @apply px-[calc(2vw)] md:px-[calc(15px+3vw)];
+}
+
+
+.productDetails:has(h1) > h1
+{
+  font-size: calc(40px + 1vw);
+  line-height: calc(50px + 1.2vw);
+  font-weight: 500;
+}
+
+.productDetails:has(h2) > h2
+{
+  font-size: calc(35px + 0.8vw);
+  line-height: calc(43px + 1vw);
+  font-weight: 500;
+}
+
+.productDetails:has(h3) > h3
+{
+  font-size: calc(30px + 0.6vw);
+  line-height: calc(37px + 0.8vw);
+  font-weight: 500;
+}
+
+.productDetails:has(h4) > h4
+{
+  font-size: calc(25px + 0.4vw);
+  line-height: calc(32px + 0.6vw);
+  font-weight: 500;
+}
+
+.productDetails:has(h5) > h5
+{
+  font-size: calc(24px + 0.4vw);
+  line-height: calc(30px + 0.6vw);
+  font-weight: 500;
+}
+
+.productDetails:has(h6) > h6
+{
+  font-size: calc(20px + 0.2vw);
+  line-height: calc(27px + 0.4vw);
+  font-weight: 500;
+}
